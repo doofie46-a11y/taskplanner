@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploy su server Hetzner via SSH
-        uses: appleboy/ssh-action@v1.2.0
+        uses: appleboy/ssh-action@7eaf76671a0d7eec5d98ee897acda4f968735a17 # v1.2.0 (fissata per hash: audit sicurezza 2026-12-07)
         with:
           host: ${{ secrets.DEPLOY_HOST }}
           username: root
